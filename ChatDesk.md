@@ -5,7 +5,7 @@ An open source embeddable chat application for helpdesk.
 Visão Geral
 -----------
 
-Desenhado para interações de venda e assistência técnica o ChatDesk oferece tanto a ferramenta de chat incorporada na uma página ou aplicativo HTML quanto o serviço de mediação entre a ferramenta e o servidor Jabber/XMPP.
+Desenhado para interações de venda e assistência técnica o ChatDesk oferece tanto a ferramenta de chat incorporada na uma página ou aplicativo HTML quanto o serviço de mediação entre a ferramenta e o servidor [Jabber/XMPP](https://en.wikipedia.org/wiki/XMPP).
 
 Sessão de Login
 ---------------
@@ -37,7 +37,7 @@ Para usuários do chat ainda não identificados o ChatDesk estabelece uma sessã
 Interface RESTful
 -----------------
 
-O ChatDesk oferece uma série de recursos para consulta e integração de dados e operações pode meio de interface RESTful.
+O ChatDesk oferece uma série de recursos para consulta e integração de dados e operações pode meio de interface [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer).
 
 Dentre as principais funcionalidades estão:
 
