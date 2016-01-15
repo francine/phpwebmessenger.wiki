@@ -48,7 +48,3 @@ Dentre as principais funcionalidades estão:
 - Histórico de chats encerrados
 
 
-
-
-
-
