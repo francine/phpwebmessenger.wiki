@@ -1,6 +1,3 @@
-ChatDesk
-========
-
 An open source embeddable chat application for helpdesk.
 
 > `TODO:` Translate to English
